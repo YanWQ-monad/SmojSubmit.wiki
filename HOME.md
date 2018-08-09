@@ -8,7 +8,7 @@ SmojSubmit 是一个 Sublime Text 插件，它可以帮你一键提交你的代�
 - [x] [SMOJ](http://smoj.nhedu.net)
 - [x] [POJ](http://poj.org)
 - [x] [HDU](http://acm.hdu.edu.cn)
-- [ ] [BZOJ](https://www.lydsy.com/JudgeOnline/)
+- [x] [BZOJ](https://www.lydsy.com/JudgeOnline/)
 
 ### 链接
 - [使用指南](https://github.com/YanWQ-monad/SmojSubmit/wiki/使用指南)
