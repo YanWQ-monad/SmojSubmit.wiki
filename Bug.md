@@ -8,7 +8,7 @@ SmojSubmit 需要适应其它 OJ，在设计及编写的时候难免会出现一
 
 > Github Issue 是公开的。  
 > 如果你担心隐私泄露，你可以把你的隐私信息降到最小，如选用尽可能短的代码等。  
-> 如果你真的不放心，你也可以私聊我，Email 地址见个人首页（https://github.com/YanWQ-monad）。
+> 如果你真的不放心，你也可以私聊我，Email 地址见个人首页（[https://github.com/YanWQ-monad](https://github.com/YanWQ-monad)）。
 
 #### 基本信息
 - Sublime Text 版本
